@@ -15,7 +15,7 @@ export default function Prodotti() {
 
     return (
         <div className="container">
-            <h1>Prodotti</h1>
+            <h1 className="text-center">Prodotti</h1>
             <div>
                 {products.map((product) => {
                     return (
