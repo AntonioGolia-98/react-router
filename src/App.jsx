@@ -14,7 +14,6 @@ function App() {
           <Route path="/" element={<HomePage />}> </Route>
           <Route path="/About" element={<About />}> </Route>
           <Route path="/Prodotti" element={<Prodotti />}> </Route>
-          <Route path="/Prodotti/:id" element={<Prodotti />}> </Route>
         </Route>
       </Routes>
     </BrowserRouter>
