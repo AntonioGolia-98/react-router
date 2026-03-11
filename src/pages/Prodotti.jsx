@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react"
 import axios from "axios";
-import { Link } from "react-router-dom";
+
 import Card from "../components/Card";
 
 export default function Prodotti() {
@@ -20,11 +20,9 @@ export default function Prodotti() {
             <div>
                 {products.map((product) => {
                     return (
-                        <Link to={`/products/${product.id}`} key={product.id}>
-                            <Card
-                                product={product}
-                            />
-                        </Link>
+                        <Card
+                            product={product}
+                        />
                     )
                 })}
             </div>
