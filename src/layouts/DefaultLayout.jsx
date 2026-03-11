@@ -4,7 +4,7 @@ import NavBar from "../components/NavBar";
 export default function DefaultLayout() {
     return (
         <>
-            <header className="container">
+            <header>
                 <NavBar />
             </header>
 
