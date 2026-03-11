@@ -2,7 +2,7 @@ export default function Card({ product }) {
     const { id, title, price, description, category, image } = product;
 
     return (
-        <div className="card" key={id}>
+        <div className="card" key={id} id="personal-card">
             <img className="card-img-top" src={image} alt={title} />
             <div className="card-body">
                 <h5 className="card-title">{title}</h5>
