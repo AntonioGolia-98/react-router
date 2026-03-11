@@ -3,6 +3,7 @@ import DefaultLayout from "./layouts/DefaultLayout"
 import HomePage from "./pages/HomePage"
 import Prodotti from "./pages/Prodotti"
 import About from "./pages/About"
+import SingleProducts from "./pages/SingleProducts"
 
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
           <Route path="/" element={<HomePage />}> </Route>
           <Route path="/About" element={<About />}> </Route>
           <Route path="/Prodotti" element={<Prodotti />}> </Route>
+          <Route path="/Prodotti/:id" element={<SingleProducts />}> </Route>
         </Route>
       </Routes>
     </BrowserRouter>
