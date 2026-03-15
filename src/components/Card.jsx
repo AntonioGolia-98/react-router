@@ -1,5 +1,5 @@
 export default function Card({ product }) {
-    const { id, title, price, description, category, image } = product;
+    const { id, title, price, category, image } = product;
 
     return (
         <div className="card" key={id} id="personal-card">
